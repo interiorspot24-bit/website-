@@ -138,6 +138,15 @@ const categorySpecs = {
         "Materials": "High-Density Architectural Polymer / Wood Composite",
         "Applications": "Door Frames, Architraves, Wall Panelling, Wardrobes, Cabinets",
         "Pricing": "Enquire for Best Price"
+    },
+    "arte-collections": {
+        "heroDescription": "Arté Art-Inspired Artistic Wall Panels on a 5mm CPC base — waterproof, termite proof, bendable, and fire retardant.",
+        "Sizes": "2420 x 600mm (8' x 2')",
+        "Thickness": "5mm CPC Base",
+        "Series": "AT Series, ATC Series, ATS Series, ATGM Series",
+        "Edge Profiles": "Aluminium J Profile & T Profile (Black / Gold, 3 mtrs)",
+        "Features": "Water Proof, Termite Proof, Bendable, Direct Wall Application, Fire Retardant",
+        "Pricing": "Enquire for Best Price"
     }
 };
 
@@ -356,7 +365,8 @@ const productData = [
     { id: 902, name: "3D Customized Designs", category: "3d-designs", url: "is-catalogue-469-3d.html", image: "assets/product/galleries/catalogue-469-3d/page_001.jpg", price: "Rs. 300.00 / sqft", description: "Premium 3D Customized Designs material." },
     { id: 903, name: "Laminato Highlighters", category: "decoratives", url: "is-catalogue-laminato.html", image: "assets/product/galleries/catalogue-laminato/page_004.jpg", price: "Rs. 500.00 / sqft", description: "Premium Laminato Highlighters material." },
     { id: 904, name: "KD Customized Mosaics", category: "mosaics", url: "is-catalogue-kd.html", image: "assets/product/galleries/catalogue-kd/page_003.jpg", price: "Rs. 600.00 - 4,000.00 / sqft", description: "Premium KD Customized Mosaics material." },
-    { id: 905, name: "SRH Rope Molding", category: "rope-molding", url: "srh-rope-molding.html", image: "assets/img/categories/rope-molding.png", price: "Enquire for Price", description: "Architectural decorative rope mouldings and trims in 32W & 52W widths. Features 15+ patterns including twisted rope, beaded borders, and fluted reliefs for doors, wardrobes, and walls." }
+    { id: 905, name: "SRH Rope Molding", category: "rope-molding", url: "srh-rope-molding.html", image: "assets/img/categories/rope-molding.png", price: "Enquire for Price", description: "Architectural decorative rope mouldings and trims in 32W & 52W widths. Features 15+ patterns including twisted rope, beaded borders, and fluted reliefs for doors, wardrobes, and walls." },
+    { id: 906, name: "Arté Art-Inspired Panels", category: "arte-collections", url: "arte-collection.html", image: "assets/product/galleries/arte-collections/page_001.jpg", price: "Enquire for Price", description: "Complete 5mm CPC artistic wall panel collection (AT, ATC, ATS & ATGM series) in 2420x600mm (8x2 ft). Waterproof, termite proof, bendable & fire retardant." }
 ];
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -372,6 +382,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     if (window.location.pathname.includes('rope-molding.html')) {
         catFilter = 'rope-molding';
+    }
+    if (window.location.pathname.includes('arte-collections.html')) {
+        catFilter = 'arte-collections';
     }
 
     const productGrid = document.querySelector('.product-grid');
@@ -908,6 +921,19 @@ document.addEventListener('DOMContentLoaded', () => {
             'sliding': 'slim-profile.html',
             'wardrobe': 'slim-profile.html',
             
+            // Arte Collections
+            'arte': 'arte-collections.html',
+            'arte collection': 'arte-collections.html',
+            'arte collections': 'arte-collections.html',
+            'artistic wall panels': 'arte-collections.html',
+            'art inspired panels': 'arte-collections.html',
+            'cpc panels': 'arte-collections.html',
+            'arte at': 'arte-collection.html',
+            'arte atc': 'arte-collection.html',
+            'arte ats': 'arte-collection.html',
+            'arte atgm': 'arte-collection.html',
+            'arte art inspired panels': 'arte-collection.html',
+
             // Rope Molding
             'rope molding': 'rope-molding.html',
             'rope moulding': 'rope-molding.html',

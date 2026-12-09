@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description"
+        content="Explore Match Box Ultimo 9.5ft x 5inch fluted panels and matching wall sheets at Interior Spot, Chennai's top destination for interior decorative materials.">
+    <meta name="keywords"
+        content="match box ultimo, ultimo match box, fluted panel, fluted louvers, 9.5ft x 5inch louvers, interlocking louvers, chennai interiors">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Match Box Ultimo | Interior Spot Chennai</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/next-level.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --next-blue: #1a3b8f;
+        }
+
+        /* ===== PDP LAYOUT ===== */
+        .pdp-layout {
+            display: flex;
+            gap: 50px;
+            padding: 60px 0;
+            align-items: flex-start;
+        }
+
+        .pdp-images {
+            flex: 1;
+            position: sticky;
+            top: 40px;
+        }
+
+        .pdp-main-image {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+            background: #f5f5f5;
+            cursor: pointer;
+        }
+
+        .pdp-main-image img {
+            width: 100%;
+            height: auto;
+            max-height: 600px;
+            object-fit: cover;
+            display: block;
+            aspect-ratio: 4/5;
+            transition: transform 0.4s ease;
+        }
+
+        .pdp-main-image:hover img {
+            transform: scale(1.03);
+        }
+
+        .pdp-details {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .pdp-sku {
+            font-size: 13px;
+            color: #888;
+            font-weight: 500;
+        }
+
+        .pdp-title {
+            font-size: 32px;
+            font-weight: 800;
+            color: #111;
+            line-height: 1.2;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .pdp-price-wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .pdp-price {
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+        }
+
+        .pdp-price .current {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--next-blue);
+        }
+
+        .pdp-price-wrap .tax {
+            font-size: 11px;
+            color: #777;
+        }
+
+        .pdp-actions {
+            margin: 20px 0;
+        }
+
+        .pdp-specs {
+            margin-top: 20px;
+        }
+
+        .pdp-specs h2 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #111;
+        }
+
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .specs-table th,
+        .specs-table td {
+            border: 1px solid #e0e0e0;
+            padding: 12px 15px;
+            font-size: 14px;
+            text-align: left;
+        }
+
+        .specs-table th {
+            font-weight: 600;
+            color: #333;
+            width: 35%;
+            background: #fafafa;
+        }
+
+        .specs-table td {
+            color: #555;
+        }
+
+        @media (max-width: 900px) {
+            .pdp-layout {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .pdp-images {
+                position: static;
+            }
+
+            .pdp-title {
+                font-size: 26px;
+            }
+        }
+
+        /* ===== GALLERY ===== */
+        .gallery-section {
+            padding: 60px 0;
+            background: #fafafa;
+        }
+
+        .gallery-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .gallery-header h2 {
+            font-size: 32px;
+            font-weight: 800;
+            color: #111;
+        }
+
+        .crayon-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .crayon-img-wrap {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            aspect-ratio: 4/5;
+            background: #fff;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .crayon-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .crayon-img-wrap:hover img {
+            transform: scale(1.05);
+        }
+
+        .enquire-bar {
+            text-align: center;
+            padding: 40px 0 30px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .btn-wa-large {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: #25D366;
+            color: white;
+            padding: 16px 32px;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.2);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .btn-wa-large:hover {
+            transform: translateY(-2px);
+            background: #1bab52;
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.3);
+        }
+
+        /* ===== BRAND CARDS (Related Products) ===== */
+        .related-products-section {
+            padding: 60px 0 80px;
+            background: #fff;
+        }
+
+        .related-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .related-header h2 {
+            font-size: 32px;
+            font-weight: 800;
+            color: #111;
+        }
+
+        .brand-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 28px;
+        }
+
+        .brand-card {
+            background: #fff;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 3px 18px rgba(0, 0, 0, 0.07);
+            border: 1.5px solid #f0f0f5;
+            display: flex;
+            flex-direction: column;
+            transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        .brand-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 40px rgba(26, 59, 143, 0.14);
+            border-color: #c8d5ff;
+        }
+
+        .brand-card .card-img {
+            width: 100%;
+            aspect-ratio: 4/5;
+            overflow: hidden;
+            background: #f5f6fb;
+        }
+
+        .brand-card .card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .brand-card:hover .card-img img {
+            transform: scale(1.08);
+        }
+
+        .brand-card .card-body {
+            padding: 18px 18px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            flex: 1;
+        }
+
+        .brand-name {
+            font-size: 16px;
+            font-weight: 700;
+            color: #1a1a2e;
+            line-height: 1.3;
+            text-decoration: none;
+            display: block;
+        }
+
+        .brand-desc {
+            font-size: 13px;
+            color: #888;
+            line-height: 1.55;
+            flex: 1;
+            margin-bottom: 8px;
+        }
+
+        .card-specs {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #f8f9ff;
+            padding: 10px 14px;
+            border-radius: 10px;
+            margin-bottom: 12px;
+            font-size: 12px;
+            font-weight: 600;
+            color: #555;
+            border: 1px solid #eef1ff;
+        }
+
+        .card-specs .spec-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .card-specs .spec-item i {
+            color: #5c7aff;
+            font-size: 11px;
+        }
+
+        .card-specs .price {
+            color: var(--next-blue);
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        .card-actions {
+            display: flex;
+            gap: 12px;
+            margin-top: auto;
+        }
+
+        .btn-wa {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            background: #25D366;
+            color: #fff;
+            padding: 14px 16px;
+            min-height: 44px;
+            border-radius: 11px;
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.25s ease;
+        }
+
+        .btn-wa:hover {
+            background: #1bab52;
+            transform: scale(1.02);
+        }
+
+        .btn-phone {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #eef1ff;
+            color: var(--next-blue);
+            padding: 14px 16px;
+            min-height: 44px;
+            border-radius: 11px;
+            font-size: 14px;
+            text-decoration: none;
+            border: 1.5px solid #d0d9ff;
+            transition: all 0.25s ease;
+            min-width: 44px;
+        }
+
+        .btn-phone:hover {
+            background: var(--next-blue);
+            color: white;
+            border-color: var(--next-blue);
+        }
+
+        @media (max-width: 768px) {
+            .brand-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 14px;
+            }
+
+            .brand-name {
+                font-size: 14px;
+            }
+
+            .card-specs {
+                padding: 8px 10px;
+                font-size: 11px;
+                flex-direction: row;
+                flex-wrap: wrap;
+                align-items: center;
+                justify-content: flex-start;
+                gap: 6px;
+            }
+
+            .card-specs .price {
+                margin-left: auto;
+                margin-top: 0;
+            }
+
+            .btn-wa,
+            .btn-phone {
+                padding: 9px 10px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header id="site-header"></header>
+
+    <main class="container pdp-layout" role="main">
+        <!-- LEFT: IMAGE -->
+        <div class="pdp-images">
+            <div class="pdp-main-image">
+                <img decoding="async" loading="lazy" src="assets/product/galleries/match-box-ultimo/page_002.jpg"
+                    alt="Match Box Ultimo Fluted Panels">
+            </div>
+        </div>
+
+        <!-- RIGHT: DETAILS -->
+        <div class="pdp-details">
+            <div class="pdp-sku">SKU: ULTIMO-MB-95X5</div>
+            <h1 class="pdp-title">Match Box Ultimo</h1>
+
+            <div class="pdp-price-wrap">
+                <div class="pdp-price">
+                    <span class="current">Enquire for Best Price</span>
+                </div>
+                <span class="tax">Tax included. Available in wholesale &amp; retail supply.</span>
+            </div>
+
+            <div class="pdp-actions">
+                <a href="https://wa.me/918220667127?text=Hi, I'm interested in Match Box Ultimo." class="btn-wa-large"
+                    target="_blank" aria-label="Enquire on WhatsApp">
+                    <i class="fab fa-whatsapp"></i> Enquire Now
+                </a>
+            </div>
+
+            <div class="pdp-specs">
+                <h2>Product Specifications</h2>
+                <table class="specs-table">
+                    <tr>
+                        <th>Collection Name</th>
+                        <td>Match Box Ultimo (ULTIMO® MATCH Box)</td>
+                    </tr>
+                    <tr>
+                        <th>Louver Size</th>
+                        <td>9.5 ft × 5 inch</td>
+                    </tr>
+                    <tr>
+                        <th>Profiles</th>
+                        <td>4 Matched Fluted Profiles per Shade (15xx, 25xx, 35xx, 45xx) + Matching Solid Panel (MB-7xx)
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Application</th>
+                        <td>Living Rooms, Bedrooms, TV Feature Walls, Vanity Units, Wardrobes, Ceilings</td>
+                    </tr>
+                    <tr>
+                        <th>Key Features</th>
+                        <td>Seamless Interlocking, Fingerprint Resistant, Stain Proof, Water Resistant, Termite &amp;
+                            Borer Free, Easy Installation, Light Weight, Durable &amp; Strong</td>
+                    </tr>
+                    <tr>
+                        <th>Origin</th>
+                        <td>Make in India</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-header">
+                <h2>Related Images &amp; Shades</h2>
+                <p style="color: #666; margin-top: 10px;">All colourways, profiles &amp; room applications from the
+                    official Match Box Ultimo catalogue</p>
+            </div>
+
+            <div class="crayon-grid">
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_001.jpg"
+                        alt="Match Box Ultimo Catalog Page 1" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_002.jpg"
+                        alt="Match Box Ultimo Catalog Page 2" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_003.jpg"
+                        alt="Match Box Ultimo Catalog Page 3" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_004.jpg"
+                        alt="Match Box Ultimo Catalog Page 4" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_005.jpg"
+                        alt="Match Box Ultimo Catalog Page 5" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_006.jpg"
+                        alt="Match Box Ultimo Catalog Page 6" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_007.jpg"
+                        alt="Match Box Ultimo Catalog Page 7" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_008.jpg"
+                        alt="Match Box Ultimo Catalog Page 8" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_009.jpg"
+                        alt="Match Box Ultimo Catalog Page 9" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_010.jpg"
+                        alt="Match Box Ultimo Catalog Page 10" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_011.jpg"
+                        alt="Match Box Ultimo Catalog Page 11" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_012.jpg"
+                        alt="Match Box Ultimo Catalog Page 12" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_013.jpg"
+                        alt="Match Box Ultimo Catalog Page 13" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_014.jpg"
+                        alt="Match Box Ultimo Catalog Page 14" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_015.jpg"
+                        alt="Match Box Ultimo Catalog Page 15" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_016.jpg"
+                        alt="Match Box Ultimo Catalog Page 16" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_017.jpg"
+                        alt="Match Box Ultimo Catalog Page 17" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_018.jpg"
+                        alt="Match Box Ultimo Catalog Page 18" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_019.jpg"
+                        alt="Match Box Ultimo Catalog Page 19" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_020.jpg"
+                        alt="Match Box Ultimo Catalog Page 20" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_021.jpg"
+                        alt="Match Box Ultimo Catalog Page 21" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_022.jpg"
+                        alt="Match Box Ultimo Catalog Page 22" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_023.jpg"
+                        alt="Match Box Ultimo Catalog Page 23" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_024.jpg"
+                        alt="Match Box Ultimo Catalog Page 24" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_025.jpg"
+                        alt="Match Box Ultimo Catalog Page 25" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_026.jpg"
+                        alt="Match Box Ultimo Catalog Page 26" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_027.jpg"
+                        alt="Match Box Ultimo Catalog Page 27" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_028.jpg"
+                        alt="Match Box Ultimo Catalog Page 28" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_029.jpg"
+                        alt="Match Box Ultimo Catalog Page 29" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_030.jpg"
+                        alt="Match Box Ultimo Catalog Page 30" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_031.jpg"
+                        alt="Match Box Ultimo Catalog Page 31" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_032.jpg"
+                        alt="Match Box Ultimo Catalog Page 32" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_033.jpg"
+                        alt="Match Box Ultimo Catalog Page 33" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_034.jpg"
+                        alt="Match Box Ultimo Catalog Page 34" width="800" height="1000" loading="lazy"></div>
+                <div class="crayon-img-wrap"><img decoding="async"
+                        src="assets/product/galleries/match-box-ultimo/page_035.jpg"
+                        alt="Match Box Ultimo Catalog Page 35" width="800" height="1000" loading="lazy"></div>
+            </div>
+
+            <div class="enquire-bar">
+                <a href="https://wa.me/918220667127?text=Hi, I'm interested in Match Box Ultimo." class="btn-wa-large"
+                    target="_blank" aria-label="Enquire on WhatsApp">
+                    <i class="fab fa-whatsapp"></i> Enquire Now on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="related-products-section">
+        <div class="container">
+            <div class="related-header">
+                <h2>Related Products</h2>
+                <p style="color: #666; margin-top: 10px;">Explore other premium materials from Interior Spot</p>
+            </div>
+            <div class="brand-grid" id="dynamic-related-products">
+                <!-- Dynamically injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <footer id="site-footer"></footer>
+
+    <script src="assets/js/products.js" defer></script>
+    <script src="assets/js/components.js" defer></script>
+    <script src="assets/js/header-nav.js" defer></script>
+</body>
+
+</html>

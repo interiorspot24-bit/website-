@@ -91,8 +91,8 @@ window.siteHeaderHTML = `
                                 </a>
                             </div>
                         </div>
-                        <div class="mega-row">
-                            <!-- Row 2: 10 Categories -->
+                        <div class="mega-row row-9">
+                            <!-- Row 2: 9 Categories -->
                             <div class="mega-item">
                                 <a href="stone-veneer.html">
                                     <img src="assets/img/categories/stone-veneer.jpg" alt="Stone Veneer">
@@ -143,12 +143,6 @@ window.siteHeaderHTML = `
                                 </a>
                             </div>
                             <div class="mega-item">
-                                <a href="rope-molding.html">
-                                    <img src="assets/img/categories/rope-molding.png" alt="Rope Molding">
-                                    <span>Rope Molding</span>
-                                </a>
-                            </div>
-                            <div class="mega-item">
                                 <a href="arte-collections.html">
                                     <img src="assets/img/categories/arte-collections.png" alt="Arte Collections">
                                     <span>Arte Collections</span>
@@ -187,7 +181,6 @@ window.siteHeaderHTML = `
                     <a href="wpc-wall-panels.html">WPC Wall Panels</a>
                     <a href="wood-panels.html">Wood Panels</a>
                     <a href="profile-works.html">Profile Doors</a>
-                    <a href="rope-molding.html">Rope Molding</a>
                     <a href="arte-collections.html">Arte Collections</a>
                 </div>
             </div>
@@ -215,7 +208,6 @@ window.siteHeaderHTML = `
                     <li><a href="wpc-wall-panels.html">WPC Wall Panels</a></li>
                     <li><a href="wood-panels.html">Wood Panels</a></li>
                     <li><a href="profile-works.html">Profile Doors</a></li>
-                    <li><a href="rope-molding.html">Rope Molding</a></li>
                     <li><a href="arte-collections.html">Arte Collections</a></li>
                 </ul>
             </div>
@@ -272,7 +264,6 @@ window.siteFooterHTML = `
                 <li><a href="wpc-wall-panels.html">WPC Wall Panels</a></li>
                 <li><a href="wood-panels.html">Wood Panels</a></li>
                 <li><a href="profile-works.html">Profile Doors</a></li>
-                <li><a href="rope-molding.html">Rope Molding</a></li>
                 <li><a href="arte-collections.html">Arte Collections</a></li>
             </ul>
         </div>
